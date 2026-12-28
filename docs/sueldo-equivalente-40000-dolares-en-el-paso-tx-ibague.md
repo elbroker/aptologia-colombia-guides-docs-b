@@ -1,0 +1,111 @@
+---
+title: "US$40.000 en El Paso, ¿cuánto es en Ibagué?"
+description: "Para vivir en Ibagué como se vive con US$40.000 al año en El Paso, TX necesitas unos $6.450.000 (US$1.900) al mes, antes de impuestos."
+---
+
+# US$40.000 en El Paso, ¿cuánto es en Ibagué?
+
+*Para vivir en Ibagué como se vive con US$40.000 al año en El Paso, TX necesitas unos $6.450.000 (US$1.900) al mes, antes de impuestos.*
+
+Según Aptología, para vivir en Ibagué como se vive con US$40.000 al año en El Paso, TX necesitas unos $6.450.000 (US$1.900) al mes, antes de impuestos. ([US$40.000 en El Paso, ¿cuánto es en Ibagué?](https://www.aptologia.com/sueldo-equivalente/40000-dolares-en-el-paso-tx/ibague))
+
+## US$40.000 al año en El Paso, TX: ¿a cuánto equivalen en Ibagué?
+
+Para vivir en Ibagué como se vive con US$40.000 al año en El Paso, TX necesitas unos $6.450.000 (US$1.900) al mes, antes de impuestos.
+
+Sueldo al año en dólaresCiudad de hoyCiudad nueva
+
+$6.450.000 al mes
+
+para vivir igual en la ciudad nueva, antes de impuestos.
+
+## Qué significa ese sueldo en Ibagué
+
+| Comparado con | Valor | El sueldo es |
+| --- | --- | --- |
+| Arriendo mediano | $1.200.000 (US$350) | el arriendo se lleva 19 % |
+| Salario mínimo de 2026 | $1.750.905 | 3,7 veces |
+| Ingreso promedio por persona | $1.388.292 | 4,7 veces |
+| Costo básico por persona | $555.608 | 11,6 veces |
+
+## El mismo sueldo de El Paso en otras ciudades
+
+| Ciudad | Equivale al mes | Arriendo mediano |
+| --- | --- | --- |
+| Bogotá | $7.700.000 | $2.800.000 |
+| Medellín | $7.000.000 | $4.200.000 |
+| Cali | $5.950.000 | $1.900.000 |
+| Barranquilla | $5.800.000 | $2.800.000 |
+| Cartagena | $6.100.000 | $3.500.000 |
+| Bucaramanga | $7.800.000 | $2.500.000 |
+| Santa Marta | $5.700.000 | $2.500.000 |
+| Pereira | $6.900.000 | $3.200.000 |
+| Manizales | $6.400.000 | $1.800.000 |
+| Armenia | $6.850.000 | $2.000.000 |
+| Cúcuta | $5.800.000 | $1.450.000 |
+| Villavicencio | $6.200.000 | $1.900.000 |
+| Montería | $5.700.000 | $2.200.000 |
+| Sincelejo | $5.550.000 | $2.200.000 |
+| Neiva | $6.850.000 | $2.000.000 |
+| Pasto | $6.700.000 | $1.800.000 |
+| Popayán | $7.200.000 | $2.000.000 |
+| Tunja | $7.200.000 | $1.300.000 |
+| Envigado | $7.000.000 | $4.500.000 |
+| Sabaneta | $7.000.000 | $3.000.000 |
+| Itagüí | $7.000.000 | $2.600.000 |
+| Bello | $7.000.000 | $1.875.000 |
+| La Estrella | $7.000.000 | $2.500.000 |
+| Copacabana | $7.000.000 | $1.700.000 |
+| Floridablanca | $7.800.000 | $2.451.000 |
+| Girón | $7.800.000 | $1.100.000 |
+| Piedecuesta | $7.800.000 | $1.200.000 |
+| Dosquebradas | $6.900.000 | $1.700.000 |
+| Soledad | $5.800.000 | $850.000 |
+| Yumbo | $5.950.000 | $1.250.000 |
+| Los Patios | $5.800.000 | $1.800.000 |
+| Villa del Rosario | $5.800.000 | $1.000.000 |
+
+## Otros sueldos de El Paso a Ibagué
+
+| En El Paso, al año | En Ibagué, al mes |
+| --- | --- |
+| US$30.000 | $4.850.000 |
+| US$40.000 | $6.450.000 |
+| US$50.000 | $8.100.000 |
+| US$60.000 | $9.700.000 |
+| US$70.000 | $11.300.000 |
+| US$75.000 | $12.100.000 |
+| US$80.000 | $12.900.000 |
+| US$90.000 | $14.600.000 |
+| US$100.000 | $16.200.000 |
+| US$120.000 | $19.400.000 |
+| US$150.000 | $24.300.000 |
+| US$200.000 | $32.300.000 |
+
+## Relacionado
+
+Comparar El Paso y IbaguéAl revés: de Ibagué a El PasoComparar dos ciudadesSueldo equivalenteVivir en Colombia con dólaresCosto de vida en ColombiaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cómo se calcula?
+
+Se divide el sueldo por el nivel de precios de El Paso y se multiplica por el de Ibagué. No es cambiar la moneda: es lo que cuesta comprar lo mismo. No incluye impuestos ni aportes.
+
+### ¿Alcanza para arrendar en Ibagué?
+
+Sí. El arriendo mediano se lleva 19 % de ese sueldo, dentro del 30 % que se suele recomendar.
+
+## De dónde sale
+
+Las equivalencias son un cálculo de Aptologia con estas cifras, a precios de 2025. Son una guía: tus gastos pueden ser distintos.
+
+- Banco Mundial, poder de compra del consumo de los hogares en Colombia, 2025.
+- DANE, línea de pobreza monetaria por ciudad, 2025: lo mínimo que necesita una persona al mes para comida y otros gastos básicos, incluida la vivienda. Se usa para medir cuánto cambian los precios entre ciudades de Colombia; los municipios vecinos llevan el valor de su área metropolitana.
+- Oficina de Análisis Económico de EE. UU., nivel de precios por área metropolitana, 2024.
+- Arriendos de Colombia: mediana de los avisos sin amoblar vistos por Aptologia, al 2 de diciembre de 2026. Son precios pedidos y pesan más los barrios con más oferta, que suelen ser los más caros.
+- DANE, ingreso por persona del hogar, 2025.
+- Dólar a $3.403, tasa de mercado del 26 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). US$40.000 al año en El Paso, TX: ¿a cuánto equivalen en Ibagué? https://www.aptologia.com/sueldo-equivalente/40000-dolares-en-el-paso-tx/ibague

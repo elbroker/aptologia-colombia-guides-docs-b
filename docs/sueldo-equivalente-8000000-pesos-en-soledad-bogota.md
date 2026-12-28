@@ -1,0 +1,105 @@
+---
+title: "$8.000.000 en Soledad, ¿cuánto es en Bogotá?"
+description: "Para vivir en Bogotá como se vive con $8.000.000 al mes en Soledad necesitas unos $10.600.000 al mes, antes de impuestos."
+---
+
+# $8.000.000 en Soledad, ¿cuánto es en Bogotá?
+
+*Para vivir en Bogotá como se vive con $8.000.000 al mes en Soledad necesitas unos $10.600.000 al mes, antes de impuestos.*
+
+Según Aptología, para vivir en Bogotá como se vive con $8.000.000 al mes en Soledad necesitas unos $10.600.000 al mes, antes de impuestos. ([$8.000.000 en Soledad, ¿cuánto es en Bogotá?](https://www.aptologia.com/sueldo-equivalente/8000000-pesos-en-soledad/bogota))
+
+## $8.000.000 al mes en Soledad: ¿a cuánto equivalen en Bogotá?
+
+Para vivir en Bogotá como se vive con $8.000.000 al mes en Soledad necesitas unos $10.600.000 al mes, antes de impuestos.
+
+Sueldo al mes en pesosCiudad de hoyCiudad nueva
+
+$10.600.000 al mes
+
+para vivir igual en la ciudad nueva, antes de impuestos.
+
+## Qué significa ese sueldo en Bogotá
+
+| Comparado con | Valor | El sueldo es |
+| --- | --- | --- |
+| Arriendo mediano | $2.800.000 (US$820) | el arriendo se lleva 26 % |
+| Salario mínimo de 2026 | $1.750.905 | 6,1 veces |
+| Ingreso promedio por persona | $2.297.080 | 4,6 veces |
+| Costo básico por persona | $660.533 | 16,0 veces |
+
+## El mismo sueldo de Soledad en otras ciudades
+
+| Ciudad | Equivale al mes | Arriendo mediano |
+| --- | --- | --- |
+| Medellín | $9.650.000 | $4.200.000 |
+| Cali | $8.200.000 | $1.900.000 |
+| Cartagena | $8.400.000 | $3.500.000 |
+| Bucaramanga | $10.800.000 | $2.500.000 |
+| Santa Marta | $7.850.000 | $2.500.000 |
+| Pereira | $9.500.000 | $3.200.000 |
+| Manizales | $8.800.000 | $1.800.000 |
+| Armenia | $9.450.000 | $2.000.000 |
+| Cúcuta | $8.000.000 | $1.450.000 |
+| Ibagué | $8.900.000 | $1.200.000 |
+| Villavicencio | $8.550.000 | $1.900.000 |
+| Montería | $7.850.000 | $2.200.000 |
+| Sincelejo | $7.650.000 | $2.200.000 |
+| Neiva | $9.450.000 | $2.000.000 |
+| Pasto | $9.250.000 | $1.800.000 |
+| Popayán | $9.900.000 | $2.000.000 |
+| Tunja | $9.950.000 | $1.300.000 |
+| Envigado | $9.650.000 | $4.500.000 |
+| Sabaneta | $9.650.000 | $3.000.000 |
+| Itagüí | $9.650.000 | $2.600.000 |
+| Bello | $9.650.000 | $1.875.000 |
+| La Estrella | $9.650.000 | $2.500.000 |
+| Copacabana | $9.650.000 | $1.700.000 |
+| Floridablanca | $10.800.000 | $2.451.000 |
+| Girón | $10.800.000 | $1.100.000 |
+| Piedecuesta | $10.800.000 | $1.200.000 |
+| Dosquebradas | $9.500.000 | $1.700.000 |
+| Yumbo | $8.200.000 | $1.250.000 |
+| Los Patios | $8.000.000 | $1.800.000 |
+| Villa del Rosario | $8.000.000 | $1.000.000 |
+
+## Otros sueldos de Soledad a Bogotá
+
+| En Soledad, al mes | En Bogotá, al mes |
+| --- | --- |
+| $2.000.000 | $2.650.000 |
+| $3.000.000 | $3.950.000 |
+| $4.000.000 | $5.300.000 |
+| $5.000.000 | $6.600.000 |
+| $6.000.000 | $7.950.000 |
+| $8.000.000 | $10.600.000 |
+| $10.000.000 | $13.200.000 |
+| $12.000.000 | $15.900.000 |
+| $15.000.000 | $19.900.000 |
+| $20.000.000 | $26.500.000 |
+| $30.000.000 | $39.700.000 |
+
+## Relacionado
+
+Comparar Soledad y BogotáAl revés: de Bogotá a SoledadComparar dos ciudadesSueldo equivalenteVivir en Colombia con dólaresCosto de vida en ColombiaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cómo se calcula?
+
+Se divide el sueldo por el nivel de precios de Soledad y se multiplica por el de Bogotá. No es cambiar la moneda: es lo que cuesta comprar lo mismo. No incluye impuestos ni aportes.
+
+### ¿Alcanza para arrendar en Bogotá?
+
+Sí. El arriendo mediano se lleva 26 % de ese sueldo, dentro del 30 % que se suele recomendar.
+
+## De dónde sale
+
+Las equivalencias son un cálculo de Aptologia con estas cifras, a precios de 2025. Son una guía: tus gastos pueden ser distintos.
+
+- DANE, línea de pobreza monetaria por ciudad, 2025: lo mínimo que necesita una persona al mes para comida y otros gastos básicos, incluida la vivienda. Se usa para medir cuánto cambian los precios entre ciudades de Colombia; los municipios vecinos llevan el valor de su área metropolitana.
+- Arriendos de Colombia: mediana de los avisos sin amoblar vistos por Aptologia, al 2 de diciembre de 2026. Son precios pedidos y pesan más los barrios con más oferta, que suelen ser los más caros.
+- DANE, ingreso por persona del hogar, 2025.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). $8.000.000 al mes en Soledad: ¿a cuánto equivalen en Bogotá? https://www.aptologia.com/sueldo-equivalente/8000000-pesos-en-soledad/bogota

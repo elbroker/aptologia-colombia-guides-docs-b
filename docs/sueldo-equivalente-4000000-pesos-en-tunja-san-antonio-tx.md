@@ -1,0 +1,105 @@
+---
+title: "$4.000.000 en Tunja, ¿cuánto es en San Antonio?"
+description: "Para vivir en San Antonio, TX como se vive con $4.000.000 al mes en Tunja necesitas unos US$23.500 al año, antes de impuestos."
+---
+
+# $4.000.000 en Tunja, ¿cuánto es en San Antonio?
+
+*Para vivir en San Antonio, TX como se vive con $4.000.000 al mes en Tunja necesitas unos US$23.500 al año, antes de impuestos.*
+
+Según Aptología, para vivir en San Antonio, TX como se vive con $4.000.000 al mes en Tunja necesitas unos US$23.500 al año, antes de impuestos. ([Aptología](https://www.aptologia.com/sueldo-equivalente/4000000-pesos-en-tunja/san-antonio-tx))
+
+## $4.000.000 al mes en Tunja: ¿a cuánto equivalen en San Antonio, TX?
+
+Para vivir en San Antonio, TX como se vive con $4.000.000 al mes en Tunja necesitas unos US$23.500 al año, antes de impuestos.
+
+Sueldo al mes en pesosCiudad de hoyCiudad nueva
+
+US$23.500 al año
+
+para vivir igual en la ciudad nueva, antes de impuestos.
+
+## Qué significa ese sueldo en San Antonio, TX
+
+| Comparado con | Valor | El sueldo es |
+| --- | --- | --- |
+| Arriendo mediano | US$1.380 | el arriendo se lleva 71 % |
+| Ingreso mediano del hogar | US$65.056 | 36 % de ese ingreso |
+
+## El mismo sueldo de Tunja en otras ciudades
+
+| Ciudad | Equivale al año | Arriendo mediano |
+| --- | --- | --- |
+| Nueva York, NY | US$28.000 | US$4.900 |
+| Los Ángeles, CA | US$27.500 | US$2.487 |
+| Chicago, IL | US$25.500 | US$2.150 |
+| Houston, TX | US$24.500 | US$1.600 |
+| Phoenix, AZ | US$25.500 | US$1.499 |
+| Filadelfia, PA | US$25.500 | US$1.600 |
+| San Diego, CA | US$28.000 | US$2.798 |
+| Dallas, TX | US$25.500 | US$1.731 |
+| San Jose, CA | US$28.000 | US$3.064 |
+| Austin, TX | US$24.000 | US$1.595 |
+| Jacksonville, FL | US$24.000 | US$1.500 |
+| Fort Worth, TX | US$25.500 | US$1.847 |
+| Columbus, OH | US$23.500 | US$1.299 |
+| Charlotte, NC | US$23.500 | US$1.775 |
+| Indianapolis, IN | US$23.500 | US$1.300 |
+| San Francisco, CA | US$29.000 | US$4.539 |
+| Seattle, WA | US$27.500 | US$1.895 |
+| Denver, CO | US$26.000 | US$1.717 |
+| Oklahoma City, OK | US$22.000 | US$1.132 |
+| Nashville, TN | US$24.000 | US$1.810 |
+| Washington, DC | US$26.500 | US$2.350 |
+| El Paso, TX | US$22.000 | US$1.250 |
+| Boston, MA | US$27.000 | US$3.475 |
+| Las Vegas, NV | US$25.000 | US$1.586 |
+| Portland, OR | US$26.500 | US$1.502 |
+| Detroit, MI | US$24.500 | US$1.250 |
+| Louisville, KY | US$23.500 | US$1.170 |
+| Memphis, TN | US$23.000 | US$1.175 |
+| Baltimore, MD | US$25.500 | US$1.659 |
+
+## Otros sueldos de Tunja a San Antonio
+
+| En Tunja, al mes | En San Antonio, al año |
+| --- | --- |
+| $2.000.000 | US$11.500 |
+| $3.000.000 | US$17.500 |
+| $4.000.000 | US$23.500 |
+| $5.000.000 | US$29.000 |
+| $6.000.000 | US$35.000 |
+| $8.000.000 | US$46.500 |
+| $10.000.000 | US$58.000 |
+| $12.000.000 | US$70.000 |
+| $15.000.000 | US$87.500 |
+| $20.000.000 | US$116.500 |
+| $30.000.000 | US$174.500 |
+
+## Relacionado
+
+Comparar Tunja y San AntonioAl revés: de San Antonio a TunjaComparar dos ciudadesSueldo equivalenteVivir en Colombia con dólaresCosto de vida en ColombiaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cómo se calcula?
+
+Se divide el sueldo por el nivel de precios de Tunja y se multiplica por el de San Antonio. No es cambiar la moneda: es lo que cuesta comprar lo mismo. No incluye impuestos ni aportes.
+
+### ¿Alcanza para arrendar en San Antonio?
+
+Queda justo: el arriendo mediano se lleva 71 % de ese sueldo, más del 30 % que se suele recomendar.
+
+## De dónde sale
+
+Las equivalencias son un cálculo de Aptologia con estas cifras, a precios de 2025. Son una guía: tus gastos pueden ser distintos.
+
+- Banco Mundial, poder de compra del consumo de los hogares en Colombia, 2025.
+- DANE, línea de pobreza monetaria por ciudad, 2025: lo mínimo que necesita una persona al mes para comida y otros gastos básicos, incluida la vivienda. Se usa para medir cuánto cambian los precios entre ciudades de Colombia; los municipios vecinos llevan el valor de su área metropolitana.
+- Oficina de Análisis Económico de EE. UU., nivel de precios por área metropolitana, 2024.
+- Rentas de EE. UU.: mediana de los avisos vistos por Aptologia en diciembre de 2026; donde hay pocos, la renta que pagan los inquilinos según el Censo.
+- Oficina del Censo de EE. UU., encuesta ACS 2020–2024: ingreso del hogar.
+- Dólar a $3.403, tasa de mercado del 26 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). $4.000.000 al mes en Tunja: ¿a cuánto equivalen en San Antonio, TX? https://www.aptologia.com/sueldo-equivalente/4000000-pesos-en-tunja/san-antonio-tx

@@ -1,0 +1,106 @@
+---
+title: "$5.000.000 en Pasto, ¿cuánto es en Fresno?"
+description: "Para vivir en Fresno, CA como se vive con $5.000.000 al mes en Pasto necesitas unos US$35.000 al año, antes de impuestos."
+---
+
+# $5.000.000 en Pasto, ¿cuánto es en Fresno?
+
+*Para vivir en Fresno, CA como se vive con $5.000.000 al mes en Pasto necesitas unos US$35.000 al año, antes de impuestos.*
+
+Según Aptología, para vivir en Fresno, CA como se vive con $5.000.000 al mes en Pasto necesitas unos US$35.000 al año, antes de impuestos. ([Aptología](https://www.aptologia.com/sueldo-equivalente/5000000-pesos-en-pasto/fresno-ca))
+
+## $5.000.000 al mes en Pasto: ¿a cuánto equivalen en Fresno, CA?
+
+Para vivir en Fresno, CA como se vive con $5.000.000 al mes en Pasto necesitas unos US$35.000 al año, antes de impuestos.
+
+Sueldo al mes en pesosCiudad de hoyCiudad nueva
+
+US$35.000 al año
+
+para vivir igual en la ciudad nueva, antes de impuestos.
+
+## Qué significa ese sueldo en Fresno, CA
+
+| Comparado con | Valor | El sueldo es |
+| --- | --- | --- |
+| Arriendo mediano | US$1.650 | el arriendo se lleva 57 % |
+| Ingreso mediano del hogar | US$70.991 | 49 % de ese ingreso |
+
+## El mismo sueldo de Pasto en otras ciudades
+
+| Ciudad | Equivale al año | Arriendo mediano |
+| --- | --- | --- |
+| Nueva York, NY | US$38.000 | US$4.900 |
+| Los Ángeles, CA | US$37.000 | US$2.487 |
+| Chicago, IL | US$34.500 | US$2.150 |
+| Houston, TX | US$33.000 | US$1.600 |
+| Phoenix, AZ | US$34.500 | US$1.499 |
+| Filadelfia, PA | US$34.000 | US$1.600 |
+| San Antonio, TX | US$31.500 | US$1.380 |
+| San Diego, CA | US$38.000 | US$2.798 |
+| Dallas, TX | US$34.500 | US$1.731 |
+| San Jose, CA | US$37.500 | US$3.064 |
+| Austin, TX | US$32.500 | US$1.595 |
+| Jacksonville, FL | US$32.500 | US$1.500 |
+| Fort Worth, TX | US$34.500 | US$1.847 |
+| Columbus, OH | US$31.500 | US$1.299 |
+| Charlotte, NC | US$32.000 | US$1.775 |
+| Indianapolis, IN | US$31.500 | US$1.300 |
+| San Francisco, CA | US$39.000 | US$4.539 |
+| Seattle, WA | US$37.500 | US$1.895 |
+| Denver, CO | US$35.000 | US$1.717 |
+| Oklahoma City, OK | US$30.000 | US$1.132 |
+| Nashville, TN | US$32.500 | US$1.810 |
+| Washington, DC | US$36.000 | US$2.350 |
+| El Paso, TX | US$30.000 | US$1.250 |
+| Boston, MA | US$36.500 | US$3.475 |
+| Las Vegas, NV | US$34.000 | US$1.586 |
+| Portland, OR | US$36.000 | US$1.502 |
+| Detroit, MI | US$33.000 | US$1.250 |
+| Louisville, KY | US$31.500 | US$1.170 |
+| Memphis, TN | US$31.000 | US$1.175 |
+| Baltimore, MD | US$34.500 | US$1.659 |
+
+## Otros sueldos de Pasto a Fresno
+
+| En Pasto, al mes | En Fresno, al año |
+| --- | --- |
+| $2.000.000 | US$14.000 |
+| $3.000.000 | US$21.000 |
+| $4.000.000 | US$28.000 |
+| $5.000.000 | US$35.000 |
+| $6.000.000 | US$42.000 |
+| $8.000.000 | US$56.000 |
+| $10.000.000 | US$70.000 |
+| $12.000.000 | US$83.500 |
+| $15.000.000 | US$104.500 |
+| $20.000.000 | US$139.500 |
+| $30.000.000 | US$209.500 |
+
+## Relacionado
+
+Comparar Pasto y FresnoAl revés: de Fresno a PastoComparar dos ciudadesSueldo equivalenteVivir en Colombia con dólaresCosto de vida en ColombiaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cómo se calcula?
+
+Se divide el sueldo por el nivel de precios de Pasto y se multiplica por el de Fresno. No es cambiar la moneda: es lo que cuesta comprar lo mismo. No incluye impuestos ni aportes.
+
+### ¿Alcanza para arrendar en Fresno?
+
+Queda justo: el arriendo mediano se lleva 57 % de ese sueldo, más del 30 % que se suele recomendar.
+
+## De dónde sale
+
+Las equivalencias son un cálculo de Aptologia con estas cifras, a precios de 2025. Son una guía: tus gastos pueden ser distintos.
+
+- Banco Mundial, poder de compra del consumo de los hogares en Colombia, 2025.
+- DANE, línea de pobreza monetaria por ciudad, 2025: lo mínimo que necesita una persona al mes para comida y otros gastos básicos, incluida la vivienda. Se usa para medir cuánto cambian los precios entre ciudades de Colombia; los municipios vecinos llevan el valor de su área metropolitana.
+- Oficina de Análisis Económico de EE. UU., nivel de precios por área metropolitana, 2024.
+- Rentas de EE. UU.: mediana de los avisos vistos por Aptologia en diciembre de 2026; donde hay pocos, la renta que pagan los inquilinos según el Censo.
+- Oficina del Censo de EE. UU., encuesta ACS 2020–2024: ingreso del hogar.
+- Dólar a $3.403, tasa de mercado del 26 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). $5.000.000 al mes en Pasto: ¿a cuánto equivalen en Fresno, CA? https://www.aptologia.com/sueldo-equivalente/5000000-pesos-en-pasto/fresno-ca

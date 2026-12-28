@@ -1,0 +1,105 @@
+---
+title: "$2.000.000 en Sabaneta, ¿cuánto es en Nashville?"
+description: "Para vivir en Nashville, TN como se vive con $2.000.000 al mes en Sabaneta necesitas unos US$12.500 al año, antes de impuestos."
+---
+
+# $2.000.000 en Sabaneta, ¿cuánto es en Nashville?
+
+*Para vivir en Nashville, TN como se vive con $2.000.000 al mes en Sabaneta necesitas unos US$12.500 al año, antes de impuestos.*
+
+Según Aptología, para vivir en Nashville, TN como se vive con $2.000.000 al mes en Sabaneta necesitas unos US$12.500 al año, antes de impuestos. ([Aptología](https://www.aptologia.com/sueldo-equivalente/2000000-pesos-en-sabaneta/nashville-tn))
+
+## $2.000.000 al mes en Sabaneta: ¿a cuánto equivalen en Nashville, TN?
+
+Para vivir en Nashville, TN como se vive con $2.000.000 al mes en Sabaneta necesitas unos US$12.500 al año, antes de impuestos.
+
+Sueldo al mes en pesosCiudad de hoyCiudad nueva
+
+US$12.500 al año
+
+para vivir igual en la ciudad nueva, antes de impuestos.
+
+## Qué significa ese sueldo en Nashville, TN
+
+| Comparado con | Valor | El sueldo es |
+| --- | --- | --- |
+| Arriendo mediano | US$1.810 | el arriendo se lleva 174 % |
+| Ingreso mediano del hogar | US$77.371 | 16 % de ese ingreso |
+
+## El mismo sueldo de Sabaneta en otras ciudades
+
+| Ciudad | Equivale al año | Arriendo mediano |
+| --- | --- | --- |
+| Nueva York, NY | US$14.500 | US$4.900 |
+| Los Ángeles, CA | US$14.000 | US$2.487 |
+| Chicago, IL | US$13.000 | US$2.150 |
+| Houston, TX | US$12.500 | US$1.600 |
+| Phoenix, AZ | US$13.000 | US$1.499 |
+| Filadelfia, PA | US$13.000 | US$1.600 |
+| San Antonio, TX | US$12.000 | US$1.380 |
+| San Diego, CA | US$14.500 | US$2.798 |
+| Dallas, TX | US$13.000 | US$1.731 |
+| San Jose, CA | US$14.500 | US$3.064 |
+| Austin, TX | US$12.500 | US$1.595 |
+| Jacksonville, FL | US$12.500 | US$1.500 |
+| Fort Worth, TX | US$13.000 | US$1.847 |
+| Columbus, OH | US$12.000 | US$1.299 |
+| Charlotte, NC | US$12.000 | US$1.775 |
+| Indianapolis, IN | US$12.000 | US$1.300 |
+| San Francisco, CA | US$15.000 | US$4.539 |
+| Seattle, WA | US$14.500 | US$1.895 |
+| Denver, CO | US$13.500 | US$1.717 |
+| Oklahoma City, OK | US$11.500 | US$1.132 |
+| Washington, DC | US$14.000 | US$2.350 |
+| El Paso, TX | US$11.500 | US$1.250 |
+| Boston, MA | US$14.000 | US$3.475 |
+| Las Vegas, NV | US$13.000 | US$1.586 |
+| Portland, OR | US$13.500 | US$1.502 |
+| Detroit, MI | US$12.500 | US$1.250 |
+| Louisville, KY | US$12.000 | US$1.170 |
+| Memphis, TN | US$12.000 | US$1.175 |
+| Baltimore, MD | US$13.500 | US$1.659 |
+
+## Otros sueldos de Sabaneta a Nashville
+
+| En Sabaneta, al mes | En Nashville, al año |
+| --- | --- |
+| $2.000.000 | US$12.500 |
+| $3.000.000 | US$18.500 |
+| $4.000.000 | US$25.000 |
+| $5.000.000 | US$31.000 |
+| $6.000.000 | US$37.500 |
+| $8.000.000 | US$50.000 |
+| $10.000.000 | US$62.500 |
+| $12.000.000 | US$75.000 |
+| $15.000.000 | US$93.500 |
+| $20.000.000 | US$125.000 |
+| $30.000.000 | US$187.500 |
+
+## Relacionado
+
+Comparar Sabaneta y NashvilleAl revés: de Nashville a SabanetaComparar dos ciudadesSueldo equivalenteVivir en Colombia con dólaresCosto de vida en ColombiaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cómo se calcula?
+
+Se divide el sueldo por el nivel de precios de Sabaneta y se multiplica por el de Nashville. No es cambiar la moneda: es lo que cuesta comprar lo mismo. No incluye impuestos ni aportes.
+
+### ¿Alcanza para arrendar en Nashville?
+
+No alcanza para el arriendo mediano.
+
+## De dónde sale
+
+Las equivalencias son un cálculo de Aptologia con estas cifras, a precios de 2025. Son una guía: tus gastos pueden ser distintos.
+
+- Banco Mundial, poder de compra del consumo de los hogares en Colombia, 2025.
+- DANE, línea de pobreza monetaria por ciudad, 2025: lo mínimo que necesita una persona al mes para comida y otros gastos básicos, incluida la vivienda. Se usa para medir cuánto cambian los precios entre ciudades de Colombia; los municipios vecinos llevan el valor de su área metropolitana.
+- Oficina de Análisis Económico de EE. UU., nivel de precios por área metropolitana, 2024.
+- Rentas de EE. UU.: mediana de los avisos vistos por Aptologia en diciembre de 2026; donde hay pocos, la renta que pagan los inquilinos según el Censo.
+- Oficina del Censo de EE. UU., encuesta ACS 2020–2024: ingreso del hogar.
+- Dólar a $3.403, tasa de mercado del 26 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). $2.000.000 al mes en Sabaneta: ¿a cuánto equivalen en Nashville, TN? https://www.aptologia.com/sueldo-equivalente/2000000-pesos-en-sabaneta/nashville-tn

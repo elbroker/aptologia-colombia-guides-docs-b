@@ -1,0 +1,106 @@
+---
+title: "$3.000.000 en Bogotá, ¿cuánto es en Tunja?"
+description: "Para vivir en Tunja como se vive con $3.000.000 al mes en Bogotá necesitas unos $2.800.000 al mes, antes de impuestos."
+---
+
+# $3.000.000 en Bogotá, ¿cuánto es en Tunja?
+
+*Para vivir en Tunja como se vive con $3.000.000 al mes en Bogotá necesitas unos $2.800.000 al mes, antes de impuestos.*
+
+Según Aptología, para vivir en Tunja como se vive con $3.000.000 al mes en Bogotá necesitas unos $2.800.000 al mes, antes de impuestos. ([Aptología](https://www.aptologia.com/sueldo-equivalente/3000000-pesos-en-bogota/tunja))
+
+## $3.000.000 al mes en Bogotá: ¿a cuánto equivalen en Tunja?
+
+Para vivir en Tunja como se vive con $3.000.000 al mes en Bogotá necesitas unos $2.800.000 al mes, antes de impuestos.
+
+Sueldo al mes en pesosCiudad de hoyCiudad nueva
+
+$2.800.000 al mes
+
+para vivir igual en la ciudad nueva, antes de impuestos.
+
+## Qué significa ese sueldo en Tunja
+
+| Comparado con | Valor | El sueldo es |
+| --- | --- | --- |
+| Arriendo mediano | $1.300.000 (US$380) | el arriendo se lleva 46 % |
+| Salario mínimo de 2026 | $1.750.905 | 1,6 veces |
+| Ingreso promedio por persona | $1.483.268 | 1,9 veces |
+| Costo básico por persona | $620.017 | 4,5 veces |
+
+## El mismo sueldo de Bogotá en otras ciudades
+
+| Ciudad | Equivale al mes | Arriendo mediano |
+| --- | --- | --- |
+| Medellín | $2.750.000 | $4.200.000 |
+| Cali | $2.300.000 | $1.900.000 |
+| Barranquilla | $2.250.000 | $2.800.000 |
+| Cartagena | $2.400.000 | $3.500.000 |
+| Bucaramanga | $3.050.000 | $2.500.000 |
+| Santa Marta | $2.250.000 | $2.500.000 |
+| Pereira | $2.700.000 | $3.200.000 |
+| Manizales | $2.500.000 | $1.800.000 |
+| Armenia | $2.650.000 | $2.000.000 |
+| Cúcuta | $2.250.000 | $1.450.000 |
+| Ibagué | $2.500.000 | $1.200.000 |
+| Villavicencio | $2.400.000 | $1.900.000 |
+| Montería | $2.250.000 | $2.200.000 |
+| Sincelejo | $2.150.000 | $2.200.000 |
+| Neiva | $2.700.000 | $2.000.000 |
+| Pasto | $2.600.000 | $1.800.000 |
+| Popayán | $2.800.000 | $2.000.000 |
+| Envigado | $2.750.000 | $4.500.000 |
+| Sabaneta | $2.750.000 | $3.000.000 |
+| Itagüí | $2.750.000 | $2.600.000 |
+| Bello | $2.750.000 | $1.875.000 |
+| La Estrella | $2.750.000 | $2.500.000 |
+| Copacabana | $2.750.000 | $1.700.000 |
+| Floridablanca | $3.050.000 | $2.451.000 |
+| Girón | $3.050.000 | $1.100.000 |
+| Piedecuesta | $3.050.000 | $1.200.000 |
+| Dosquebradas | $2.700.000 | $1.700.000 |
+| Soledad | $2.250.000 | $850.000 |
+| Yumbo | $2.300.000 | $1.250.000 |
+| Los Patios | $2.250.000 | $1.800.000 |
+| Villa del Rosario | $2.250.000 | $1.000.000 |
+
+## Otros sueldos de Bogotá a Tunja
+
+| En Bogotá, al mes | En Tunja, al mes |
+| --- | --- |
+| $2.000.000 | $1.900.000 |
+| $3.000.000 | $2.800.000 |
+| $4.000.000 | $3.750.000 |
+| $5.000.000 | $4.700.000 |
+| $6.000.000 | $5.650.000 |
+| $8.000.000 | $7.500.000 |
+| $10.000.000 | $9.400.000 |
+| $12.000.000 | $11.300.000 |
+| $15.000.000 | $14.100.000 |
+| $20.000.000 | $18.800.000 |
+| $30.000.000 | $28.200.000 |
+
+## Relacionado
+
+Comparar Bogotá y TunjaAl revés: de Tunja a BogotáComparar dos ciudadesSueldo equivalenteVivir en Colombia con dólaresCosto de vida en ColombiaMás datos de viviendaIn English
+
+## Preguntas frecuentes
+
+### ¿Cómo se calcula?
+
+Se divide el sueldo por el nivel de precios de Bogotá y se multiplica por el de Tunja. No es cambiar la moneda: es lo que cuesta comprar lo mismo. No incluye impuestos ni aportes.
+
+### ¿Alcanza para arrendar en Tunja?
+
+Queda justo: el arriendo mediano se lleva 46 % de ese sueldo, más del 30 % que se suele recomendar.
+
+## De dónde sale
+
+Las equivalencias son un cálculo de Aptologia con estas cifras, a precios de 2025. Son una guía: tus gastos pueden ser distintos.
+
+- DANE, línea de pobreza monetaria por ciudad, 2025: lo mínimo que necesita una persona al mes para comida y otros gastos básicos, incluida la vivienda. Se usa para medir cuánto cambian los precios entre ciudades de Colombia; los municipios vecinos llevan el valor de su área metropolitana.
+- Arriendos de Colombia: mediana de los avisos sin amoblar vistos por Aptologia, al 2 de diciembre de 2026. Son precios pedidos y pesan más los barrios con más oferta, que suelen ser los más caros.
+- DANE, ingreso por persona del hogar, 2025.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). $3.000.000 al mes en Bogotá: ¿a cuánto equivalen en Tunja? https://www.aptologia.com/sueldo-equivalente/3000000-pesos-en-bogota/tunja

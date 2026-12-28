@@ -1,0 +1,63 @@
+---
+title: "Rent or buy in El Prado, Zipaquirá? Buying costs 14 years of rent"
+description: "Buying a home in El Prado, Zipaquirá costs the same as 14 years of rent. The median sale price is COP 193,000,000 (~US$56,718) and the median rent is "
+---
+
+# Rent or buy in El Prado, Zipaquirá? Buying costs 14 years of rent
+
+*Buying a home in El Prado, Zipaquirá costs the same as 14 years of rent. The median sale price is COP 193,000,000 (~US$56,718) and the median rent is COP 1,000,000 (~US$294) a month, with listings live on December 25, 2026, according to Aptologia. The gross rental yield is 7.3% a year.*
+
+According to Aptologia, buying a home in El Prado, Zipaquirá costs the same as 14 years of rent. ([Rent or buy in El Prado, Zipaquirá? Buying costs 14 years of rent](https://www.aptologia.com/en/rent-or-buy/co/zipaquira/el-prado))
+
+## Is it better to rent or buy in El Prado, Zipaquirá?
+
+Buying a home in El Prado, Zipaquirá costs the same as 14 years of rent. The median sale price is COP 193,000,000 (~US$56,718) and the median rent is COP 1,000,000 (~US$294) a month, with listings live on December 25, 2026, according to Aptologia. The gross rental yield is 7.3% a year.
+
+Cost of living in El Prado, ZipaquiráHomes for rent in El Prado, ZipaquiráWhere is rent cheapest in Zipaquirá?En español
+
+Below 15 years, buying is usually the better deal if you plan to stay several years.
+
+| Place | Sale price | Median rent | Years of rent | Gross yield |
+| --- | --- | --- | --- | --- |
+| El Prado | COP 193,000,000 (~US$56,718) | COP 1,000,000 (~US$294) | 13.6 | 7.3% |
+| Zipaquirá | COP 270,000,000 (~US$79,347) | COP 1,300,000 (~US$382) | 16.9 | 5.9% |
+
+## By home size
+
+| Size | Sale price | Median rent | Gross yield |
+| --- | --- | --- | --- |
+| 3 bedrooms | COP 190,000,000 | COP 1,100,000 | 6.9% |
+
+## Other places to compare with El Prado
+
+| Place | Sale price | Median rent | Years of rent | Gross yield |
+| --- | --- | --- | --- | --- |
+| Villa Maria | COP 185,000,000 | COP 1,000,000 | 15.5 | 6.4% |
+| San Rafael | COP 213,000,000 | COP 1,100,000 | 15.9 | 6.3% |
+| Centro | COP 250,000,000 | COP 1,200,000 | 17.0 | 5.9% |
+| Algarra | COP 300,000,000 | COP 1,350,000 | 16.3 | 6.1% |
+| Las Villas | COP 287,000,000 | COP 1,357,000 | 17.0 | 5.9% |
+| San Pablo | COP 390,000,000 | COP 1,500,000 | 16.6 | 6.0% |
+| Algarra III | COP 680,000,000 | COP 5,500,000 | 10.1 | 9.9% |
+
+## More comparisons
+
+How much does a home cost in El Prado, Zipaquirá?3 bedroomsEl Prado – Algarra IIIEl Prado – San RafaelEl Prado – Las VillasEl Prado – AlgarraEl Prado – Villa MariaEl Prado – CentroEl Prado – San PabloWhere is the best rental yield in Zipaquirá?
+
+## Frequently asked questions
+
+### Is it better to rent or buy in El Prado, Zipaquirá?
+
+Below 15 years, buying is usually the better deal if you plan to stay several years.
+
+### What is the rental yield in El Prado, Zipaquirá?
+
+7.3%. Gross yield: one year of rent divided by the sale price in the same place, before taxes and expenses.
+
+## How we measured it
+
+Aptologia counts the listings of real estate portals every day, without duplicates. These are asking prices as of December 25, 2026, not signed contracts. Housing only: food, transport and utilities are not included. Gross yield: one year of rent divided by the sale price in the same place, before taxes and expenses. US dollar figures use the market rate of 2026-12-26.
+
+## How to cite this figure
+
+Buying a home in El Prado, Zipaquirá costs the same as 14 years of rent. The median sale price is COP 193,000,000 (~US$56,718) and the median rent is COP 1,000,000 (~US$294) a month, with listings live on December 25, 2026, according to Aptologia. The gross rental yield is 7.3% a year. https://www.aptologia.com/en/rent-or-buy/co/zipaquira/el-prado

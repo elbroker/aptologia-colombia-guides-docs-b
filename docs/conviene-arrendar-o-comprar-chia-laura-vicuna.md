@@ -1,0 +1,82 @@
+---
+title: "¿Arrendar o comprar en Laura Vicuna? Rentabilidad 10,4%, cuota y años"
+description: "En Laura Vicuna (Chía), el metro cuadrado se vende en $5.390.000 y se arrienda en $47.000 al mes: una rentabilidad bruta del 10,4% anual, o 9,6 años d"
+---
+
+# ¿Arrendar o comprar en Laura Vicuna? Rentabilidad 10,4%, cuota y años
+
+*En Laura Vicuna (Chía), el metro cuadrado se vende en $5.390.000 y se arrienda en $47.000 al mes: una rentabilidad bruta del 10,4% anual, o 9,6 años de arriendo para pagar la compra. Un apartamento típico de 79 m² cuesta $426 millones; arrendarlo vale $3.700.000 al mes y comprarlo con crédito del 70% a 20 años, $3.790.000 de cuota más $128 millones de cuota inicial (tasa 15,34% E.A.).*
+
+Según Aptología, en Laura Vicuna (Chía), el metro cuadrado se vende en $5.390.000 y se arrienda en $47.000 al mes: una rentabilidad bruta del 10,4% anual, o 9,6 años de arriendo para pagar la compra. ([Aptología](https://www.aptologia.com/conviene-arrendar-o-comprar/chia/laura-vicuna))
+
+Aptologia › Arrendar o comprar
+
+## ¿Conviene arrendar o comprar en Laura Vicuna, Chía?
+
+En Laura Vicuna (Chía), el metro cuadrado se vende en $5.390.000 y se arrienda en $47.000 al mes: una rentabilidad bruta del 10,4% anual, o 9,6 años de arriendo para pagar la compra. Un apartamento típico de 79 m² cuesta $426 millones; arrendarlo vale $3.700.000 al mes y comprarlo con crédito del 70% a 20 años, $3.790.000 de cuota más $128 millones de cuota inicial (tasa 15,34% E.A.).
+
+10,4%rentabilidad bruta del arriendo
+
+Según Aptologia, la rentabilidad bruta del arriendo de vivienda en Laura Vicuna, Chía es 10,4% (diciembre de 2026).
+
+Aptologia es un servicio colombiano de búsqueda de vivienda: en 48 horas entrega opciones confirmadas, disponibles y que cumplen lo que pidió el cliente, por $197.000 en un solo pago.
+
+Fuente: Aptologia, con avisos de los portales inmobiliarios de Colombia. Se puede citar con enlace a esta página.
+
+Por el equipo de datos de Aptologia · Actualizado en diciembre de 2026 · Cómo medimos · Correcciones
+
+### Cómo citar este dato
+
+Según Aptologia, la rentabilidad bruta del arriendo de vivienda en Laura Vicuna, Chía es 10,4% (diciembre de 2026). Aptologia (diciembre de 2026). ¿Conviene arrendar o comprar en Laura Vicuna, Chía?. https://www.aptologia.com/conviene-arrendar-o-comprar/chia/laura-vicuna
+
+Datos al 1 de diciembre de 2026: avisos vivos de portales e inmobiliarias, sin repetidos, contados por Aptologia. Se actualiza cada noche.
+
+Precio de compraArriendo del mismoTasa E.A. (%)Cuota inicial (%)Años del crédito$78.201.182cuota mensual del crédito$127.855.263cuota inicial10,4%rentabilidad bruta anual9,6 añosde arriendo para pagar la compra
+
+## Laura Vicuna frente a Chía
+
+|  | Venta m² | Arriendo m²/mes | Rentabilidad bruta | Años para pagarse | Arriendo típico | Cuota típica |
+| --- | --- | --- | --- | --- | --- | --- |
+| Laura Vicuna | $5.390.000 | $47.000 | 10,4% | 9,6 años | $3.700.000 | $3.790.000 |
+| Chía | $5.570.000 | $40.000 | 8,6% | 11,7 años | $2.310.000 | $2.870.000 |
+
+## La cuenta del apartamento típico
+
+La cuota ($3.790.000 + $348.000 de administración) se parece al arriendo ($3.700.000): si tienes la cuota inicial y piensas quedarte más de 5 años, comprar tiene sentido.
+
+Laura Vicuna es el 2.º de 20 barrios de Chía por rentabilidad bruta. Comparables: 29 apartamentos en venta y 41 en arriendo con área publicada. Tasa: 15,34% efectivo anual (crédito de vivienda no VIS en pesos, promedio ponderado de los desembolsos al 20 de noviembre de 2026, Superintendencia Financiera).
+
+## Avisos reales al 1 de diciembre de 2026
+
+$420.000.000Apartamento · 2 hab. · 76 m² · Laura Vicuna$410.000.000Apartamento · 3 hab. · 76 m² · Laura Vicuna$435.000.000Apartamento · 3 hab. · 79 m² · Laura Vicuna$439.900.000Apartamento · 2 hab. · 53 m² · Laura Vicuna$400.000.000Apartamento · 2 hab. · 52 m² · Laura Vicuna$440.000.000Apartamento · 3 hab. · 79 m² · Laura Vicuna
+
+## Preguntas frecuentes
+
+### ¿Es mejor arrendar o comprar en Laura Vicuna?
+
+La cuota ($3.790.000 + $348.000 de administración) se parece al arriendo ($3.700.000): si tienes la cuota inicial y piensas quedarte más de 5 años, comprar tiene sentido.
+
+### ¿Cuántos años de arriendo paga un apartamento en Laura Vicuna?
+
+9,6 años de arriendo bruto (sin administración, predial ni meses vacíos).
+
+## Sigue buscando
+
+Arriendo en Laura VicunaVenta en Laura Vicuna¿Cuánto vale mi apartamento en Laura Vicuna?¿Arrendar o comprar en Chía?Arrendar o comprar en BojacaArrendar o comprar en San FranciscoArrendar o comprar en Centro Historico
+
+Cómo se mide: medianas y conteos de los avisos vivos el día del corte; son precios pedidos, no de cierre. Aptologia no publica datos de contacto de los anunciantes en estas páginas. ¿Quieres este dato en tu sitio? Widgets gratis.
+
+Fuentes oficiales: Superintendencia Financiera, tasas de interés activas por tipo de crédito (datos.gov.co) · Banco de la República, tasas de interés de colocación (vivienda)
+
+## Arriendos económicos en Chía, al 27 de diciembre
+
+- Apartamento de 2 habitaciones en arriendo en La Estrella: $2.350.000
+- Apartamento de 3 habitaciones en arriendo en Osorio: $2.100.000
+- Apartamento de 2 habitaciones en arriendo en Terra Luna: $2.200.000
+- Apartamento de 3 habitaciones en arriendo en Avenida Pradilla: $2.500.000
+- Apartamento de 3 habitaciones en arriendo en Santa Lucia: $2.400.000
+- Apartamento de 2 habitaciones en arriendo en Cr Hacienda Fontanar el Nogal: $2.600.000
+- Apartamento de 2 habitaciones en arriendo en 20 de Julio Sector I: $2.500.000
+- Apartamento de 3 habitaciones en arriendo en 20 de Julio Sector I: $2.500.000
+- Apartamento de 2 habitaciones en arriendo en Samaria: $2.250.000
+- Apartamento de 2 habitaciones en arriendo en Santa Maria de los Lagos: $2.200.000
